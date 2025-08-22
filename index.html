@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+<nav class ="navbar">
+<div class="navbar-brand">Gerard Sam Animas | Portfolio</div>
+    <ul class="navbar-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="files/GerardAnimas_2025.pdf" target="_blank">Resume</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-toggle">🌙</button>
+</div>
+</nav>
+
+<section class="intro-section" id="home">
+    <div class="intro-content">
+        <div class="text-block">
+            <p class="greeting">Hi, I'm</p>
+            <h1 class="name">Sam</h1>
+            <h2 class="position">Java Developer</h2>
+            <p class="description">
+                With a strong background in tech support and client-facing roles, I bring a practical,  problem-solving mindset to every project I build. I’m passionate about back-end development, lifelong learning, and creating clean, efficient code.
+            </p>
+            <div class="buttons">
+                <button class="contact-button" onclick="scrollToSection('contact')">Contact Me</button>
+                <button class="projects-button" onclick="scrollToSection('projects')">View Projects</button>
+            </div>
+        </div>
+
+        <div class="picture-wrapped">
+            <img src="pictures/profile%20photo.jpeg" alt="My Picture" class="profile-photo">
+        </div>
+    </div>
+</section>
+
+<section class="about-section" id="about">
+    <div class="about-header">
+        <h1 class="about-title">
+            <span class="white-text">About</span> <span class="red-text">Me</span>
+        </h1>
+    </div>
+
+    <div class="about-box">
+        <p class="about-description">
+            I'm a former IT support and client-facing professional, now fully committed to becoming a software developer. I’m currently studying full-time at Uplift Code Camp, where I’m building a strong foundation in Java and object-oriented programming.
+<br><br>
+            I hold a Bachelor of Science in Technical Communication from Mapúa University, where I developed strong communication and analytical skills—abilities I now carry into my programming work.
+<br><br>
+            I’m known for being resilient, persistent, and always ready to take on challenges headfirst. As a lifelong learner and a true student of the game, I approach every bug, feature, and project with curiosity and grit. With my background in technical support and client service, I combine technical skills with empathy and communication to deliver user-focused solutions.
+        </p>
+    </div>
+</section>
+
+
+<section class="projects-section" id="projects">
+    <div class="projects-header">
+        <h1 class="projects-title">
+            <span class="white-text">My</span> <span class="red-text">Projects</span>
+        </h1>
+        <p class="projects-description">
+            Below are some of the projects I have built so far to apply and sharpen my skills in Java, back-end logic, and other technologies I’ve been learning.
+        </p>
+    </div>
+
+
+    <div class="project-list">
+        <div class="project-card">
+            <img src="pictures/PersonCRUD Documentation.png" alt="Project 1" class="project-image" />
+            <h2 class="project-name">Person CRUD </h2>
+            <p class="project-info">
+                A Java-based console app that allows users to add, view, edit, remove, and save personal records in a CSV file.
+            </p>
+
+            <div class="project-footer">
+
+            <div class="tech-stack">Java</div>
+
+
+            <a href="https://gitlab.com/your-repo-link" class="gitlab-button" target="_blank">View on GitLab</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="pictures/GeometryCalculator Documentation.png" alt="Project 2" class="project-image">
+            <h3 class="project-name">Geometry Calculator</h3>
+            <p class="project-info">A Java-based console app that calculates area, perimeter, and volume for basic geometric shapes using user input and clean, modular code.</p>
+
+            <div class="project-footer">
+
+            <div class="tech-stack">Java</div>
+
+            <a href="https://gitlab.com/your-repo-link" class="gitlab-button" target="_blank">View on GitLab</a>
+        </div>
+        </div>
+    </div>
+</section>
+
+<section class="skills-section" id="skills">
+    <h1 class="skills-title">
+        <span class="white-text">My</span> <span class="red-text">Skills</span>
+    </h1>
+    <p class="skills-description">Below are the technical skills I have developed through hands-on projects with <br> a focus on Java development and foundational web technologies.</p>
+
+    <div class="skills-cards">
+        <div class="skill-box">
+            <h3 class="skill-category">Programming Languages</h3>
+            <ul class="skill-list">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">HTML/CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Python</span>
+            </ul>
+        </div>
+
+        <div class="skill-box">
+            <h3 class="skill-category">Database</h3>
+            <ul class="skill-list">
+                <span class="skill-tag">MariaDB</span>
+            </ul>
+        </div>
+
+        <div class="skill-box">
+            <h3 class="skill-category">Tools</h3>
+            <div class="skill-tags">
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">DBeaver</span>
+            </div>
+        </div>
+
+        <div class="skill-box">
+            <h3 class="skill-category">Design</h3>
+            <ul class="skill-list">
+                <span class="skill-tag">Figma</span>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<section class="contact-section" id="contact">
+    <div class="contact-header">
+        <h1 class="contact-title">
+           <span class="white-text">Let’s</span> <span class="red-text">Connect!</span>
+        </h1>
+        <div class="contact-line"></div>
+        <p class="contact-description">
+            If you would like to connect, collaborate, or just have a question about my work, you are more than welcome to reach me on the platforms below.
+        </p>
+    </div>
+
+
+    <div class="contact-card">
+        <a href="https://www.linkedin.com/in/gerard-sam-animas-55b2b51a2/" class="contact-box">
+            <p class="contact-label">LinkedIn</p>
+        </a>
+
+        <a href="mailto:gsamanimas@gmail.com" class="contact-box">
+            <p class="contact-label">Email</p>
+        </a>
+    </div>
+
+
+</section>
+<script src="script.js"></script>
+
+<footer class="website-footer">
+    <p>&copy; 2025 Gerard Sam Animas. All rights reserved.</p>
+</footer>
+</body>
+</html>
